@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-sample-plugin",
+	"name": "obsidian-paste-youtube-timestamp",
 	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"description": "Obsidian plugin that transforms pasted YouTube links with timestamps into formatted markdown links",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {
